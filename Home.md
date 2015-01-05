@@ -21,3 +21,4 @@ git은 버전 관리와 개발자 간에 소통에 필요한 모든 기능이 �
 - http://pcottle.github.io/learnGitBranching/ Git 브랜칭 배우기
 - http://learnbranch.urigit.com/ Git 브랜칭 배우기(한글)
 - http://marklodato.github.io/visual-git-guide/index-ko.html A Visual Git Reference
+- https://www.gitignore.io/ gitignore 템플릿
