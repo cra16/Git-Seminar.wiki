@@ -4,8 +4,11 @@ git은 버전 관리와 개발자 간에 소통에 필요한 모든 기능이 �
 
 이번 세미나에서는 버전관리가 왜 중요한지, 왜 해야하는지 알아보고, 대표적인 버전관리 소프트웨어인 git을 실제로 설치해보고, 명령줄 모드에서의 실습과, GUI 환경에서의 실습을 다뤄봅니다. 또한 GitHub과 연동해보고, 자신의 프로젝트를 서버로 올려 관리하고 다른 사람과 커뮤니케이션하는 방법을 다룰 예정입니다.
 
+## 실습하는 중에 참고하세요
+- http://blog.outsider.ne.kr/572 Git 명령어 정리
+
 ## 참고 링크
-이 세미나에서 참고하거나 사용한 링크 모음입니다.
+이 세미나에서 참고하거나 사용한, 그리고 Git을 배우는데 도움이 되는 링크 모음입니다.
 - http://git-scm.com/book/ko/v1 Pro Git 한국어판
 - http://rogerdudler.github.io/git-guide/index.ko.html Git 간편 안내서
 - http://www.slideshare.net/ibare/dvcs-git 버전 관리를 들어본적 없는 사람들을 위한 DVCS - Git
@@ -13,3 +16,5 @@ git은 버전 관리와 개발자 간에 소통에 필요한 모든 기능이 �
 - http://www.slideshare.net/einsub/svn-git-17386752 SVN 능력자를 위한 Git 개념 가이드
 - https://try.github.io/ Git 온라인 인터렉티브 튜토리얼
 - http://pcottle.github.io/learnGitBranching/ Git 브랜칭 배우기
+- http://learnbranch.urigit.com/ Git 브랜칭 배우기(한글)
+- http://marklodato.github.io/visual-git-guide/index-ko.html A Visual Git Reference
