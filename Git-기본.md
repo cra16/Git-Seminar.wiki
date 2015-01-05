@@ -68,4 +68,4 @@ Git 전역 설정 파일을 텍스트 에디터에서 열고 직접 편집합니
 # 변경 사항 저장하기
 
 ## git add
-`git add` 명령어는 현재 작업 디렉토리의 변경 사항을 staging area(준비 영역)에 추가하는 명령입니다. Git은 `git add`로 추가된 
+`git add` 명령어는 현재 작업 디렉토리의 변경 사항을 staging area(준비 영역)에 추가하는 명령입니다. Git은 `git add`로 추가된 파일들을 다음번 commit에 반영합니다. 
