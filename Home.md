@@ -5,6 +5,7 @@ git은 버전 관리와 개발자 간에 소통에 필요한 모든 기능이 �
 이번 세미나에서는 버전관리가 왜 중요한지, 왜 해야하는지 알아보고, 대표적인 버전관리 소프트웨어인 git을 실제로 설치해보고, 명령줄 모드에서의 실습과, GUI 환경에서의 실습을 다뤄봅니다. 또한 GitHub과 연동해보고, 자신의 프로젝트를 서버로 올려 관리하고 다른 사람과 커뮤니케이션하는 방법을 다룰 예정입니다.
 
 ## 발표 자료
+후반부는 http://www.slideshare.net/ibare/dvcs-git 의 내용입니다.
 - https://dl.dropboxusercontent.com/u/3361553/Version-Control-and-Collaborate-with-Git.pdf
 
 ## 인터렉티브 Git 튜토리얼
